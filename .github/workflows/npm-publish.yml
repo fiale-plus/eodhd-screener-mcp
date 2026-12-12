@@ -56,5 +56,5 @@ jobs:
 
       - name: Verify published version
         run: |
-          echo "Successfully published eodhd-screener-mcp@${{ steps.version.outputs.version }} to NPM"
-          echo "Package should be available at: https://www.npmjs.com/package/eodhd-screener-mcp"
+          echo "Successfully published @fiale-plus/eodhd-screener-mcp@${{ steps.version.outputs.version }} to NPM"
+          echo "Package should be available at: https://www.npmjs.com/package/@fiale-plus/eodhd-screener-mcp"
