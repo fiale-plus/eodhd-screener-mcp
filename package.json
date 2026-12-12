@@ -1,7 +1,7 @@
 {
   "name": "eodhd-screener-mcp",
   "version": "0.0.0-dev",
-  "description": "MCP server for EODHD stock screening, fundamentals, and technical indicators - Multi-stage filtering with RSI, SMA, market cap, and more",
+  "description": "Unofficial MCP server for EODHD stock screening, fundamentals, and technical indicators - Multi-stage filtering with RSI, SMA, market cap, and more",
   "keywords": [
     "mcp",
     "model-context-protocol",

@@ -1,4 +1,4 @@
-# EODHD Screener MCP Server
+# Unofficial EODHD Screener MCP Server
 
 [![npm version](https://badge.fury.io/js/eodhd-screener-mcp.svg)](https://badge.fury.io/js/eodhd-screener-mcp)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
@@ -8,7 +8,7 @@
 [![Tests](https://github.com/fiale-plus/eodhd-screener-mcp/actions/workflows/test-main.yml/badge.svg)](https://github.com/fiale-plus/eodhd-screener-mcp/actions/workflows/test-main.yml)
 [![PR Tests](https://github.com/fiale-plus/eodhd-screener-mcp/actions/workflows/test-pr.yml/badge.svg)](https://github.com/fiale-plus/eodhd-screener-mcp/actions/workflows/test-pr.yml)
 
-🚀 **Professional-grade MCP server** for advanced stock screening using EODHD financial APIs. Multi-stage filtering with technical indicators, fundamental analysis, and market data.
+🚀 **Unofficial community MCP server** for advanced stock screening using EODHD financial APIs. Multi-stage filtering with technical indicators, fundamental analysis, and market data.
 
 **Perfect for:** Quantitative analysis, algorithmic trading research, portfolio management, and financial AI applications.
 
@@ -271,3 +271,9 @@ npm run test
 - **Manual Dispatch**: Option to run full tests with real API key
 
 See [Tests README](tests/README.md) for detailed testing information.
+
+## Disclaimer
+
+This is an **unofficial**, **community-maintained** MCP server using the public [EODHD API](https://eodhd.com/). It is **not affiliated with, endorsed by, or sponsored by EODHD**. EODHD also offers its own official MCP server at https://mcp.eodhd.com.
+
+This software is provided "AS IS" under the MIT License, without warranty of any kind.
