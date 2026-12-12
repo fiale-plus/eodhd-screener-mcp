@@ -1,6 +1,6 @@
 # Unofficial EODHD Screener MCP Server
 
-[![npm version](https://badge.fury.io/js/eodhd-screener-mcp.svg)](https://badge.fury.io/js/eodhd-screener-mcp)
+[![npm version](https://img.shields.io/npm/v/@fiale-plus/eodhd-screener-mcp.svg)](https://www.npmjs.com/package/@fiale-plus/eodhd-screener-mcp)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![MCP](https://img.shields.io/badge/MCP-Compatible-blue)](https://modelcontextprotocol.io)
@@ -27,7 +27,7 @@
 
 ```bash
 # Install globally
-npm install -g eodhd-screener-mcp
+npm install -g @fiale-plus/eodhd-screener-mcp
 
 # Set API key
 export EODHD_API_KEY="your_eodhd_api_key"
@@ -82,7 +82,7 @@ Add to your Claude Desktop configuration file:
   "mcpServers": {
     "eodhd-screener": {
       "command": "npx",
-      "args": ["eodhd-screener-mcp"],
+      "args": ["@fiale-plus/eodhd-screener-mcp"],
       "env": {
         "EODHD_API_KEY": "your_api_key_here"
       }
@@ -115,7 +115,7 @@ Add a `.claude.json` configuration file to your project root:
   "mcpServers": {
     "eodhd-screener": {
       "command": "npx",
-      "args": ["eodhd-screener-mcp"],
+      "args": ["@fiale-plus/eodhd-screener-mcp"],
       "env": {
         "EODHD_API_KEY": "your_api_key_here"
       }
@@ -141,8 +141,8 @@ Add a `.claude.json` configuration file to your project root:
 
 ### Installation Notes
 
-- **NPM Package**: The `npx eodhd-screener-mcp` command will automatically download and run the latest version
-- **Global Install**: Use `npm install -g eodhd-screener-mcp` for faster startup (no download needed)
+- **NPM Package**: The `npx @fiale-plus/eodhd-screener-mcp` command will automatically download and run the latest version
+- **Global Install**: Use `npm install -g @fiale-plus/eodhd-screener-mcp` for faster startup (no download needed)
 - **Local Development**: Use the local installation method if you're developing or customizing the server
 
 ### Versioning

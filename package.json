@@ -1,5 +1,5 @@
 {
-  "name": "eodhd-screener-mcp",
+  "name": "@fiale-plus/eodhd-screener-mcp",
   "version": "0.0.0-dev",
   "description": "Unofficial MCP server for EODHD stock screening, fundamentals, and technical indicators - Multi-stage filtering with RSI, SMA, market cap, and more",
   "keywords": [
@@ -23,7 +23,7 @@
   "author": "Pavel",
   "repository": {
     "type": "git",
-    "url": "https://github.com/fiale-plus/eodhd-screener-mcp.git"
+    "url": "git+https://github.com/fiale-plus/eodhd-screener-mcp.git"
   },
   "homepage": "https://github.com/fiale-plus/eodhd-screener-mcp#readme",
   "bugs": {
@@ -32,10 +32,10 @@
   "license": "MIT",
   "type": "module",
   "bin": {
-    "eodhd-screener-mcp": "./dist/index.js"
+    "eodhd-screener-mcp": "dist/index.js"
   },
   "scripts": {
-    "build": "tsc",
+    "build": "tsc && chmod +x dist/index.js",
     "dev": "tsx watch src/index.ts",
     "start": "node dist/index.js",
     "inspector": "npx mcp-cli inspect dist/index.js",
